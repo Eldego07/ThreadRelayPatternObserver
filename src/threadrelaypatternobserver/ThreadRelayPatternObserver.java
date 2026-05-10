@@ -4,6 +4,7 @@
  */
 package threadrelaypatternobserver;
 
+
 /**
  *
  * @author Diego
@@ -14,7 +15,10 @@ public class ThreadRelayPatternObserver {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        RelayRunForm fS = new RelayRunForm();
+        fS.setLocationRelativeTo(null);
+        fS.setExtendedState(javax.swing.JFrame.NORMAL);
+        fS.setVisible(true);
     }
     
 }
